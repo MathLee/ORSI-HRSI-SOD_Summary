@@ -175,20 +175,19 @@
 23 | **JVCI** | GINet: Graph Interactive Network with Semantic-guided Spatial Refinement for Salient Object Detection in Optical Remote Sensing Images | [Paper](https://www.sciencedirect.com/science/article/pii/S104732032400213X?via%3Dihub=)/Code
 24 | **IEEE IGARSS** | Edge Complementary Multi-Scale Aggregation Network for Salient Object Detection in Optical Remote Sensing Images | [Paper](https://ieeexplore.ieee.org/document/10642328)/Code
 25 | **Electronics** | Dual-Stream Feature Collaboration Perception Network for Salient Object Detection in Remote Sensing Images | [Paper](https://www.mdpi.com/2079-9292/13/18/3755)/[Code](https://github.com/OrangeCat12352/DCPNet)
-26 | **Expert Systems with Applications** | Multi–source Information Fusion Attention Network for Weakly Supervised Salient Object Detection in Optical Remote Sensing Images | [Paper](https://www.sciencedirect.com/science/article/pii/S0957417424023728?via=ihub)/Code
-27 | **IEEE TGRS** | Localization, Balance and Affinity: A Stronger Multifaceted Collaborative Salient Object Detector in Remote Sensing Images | [Paper](https://ieeexplore.ieee.org/document/10770163)/[Code](https://github.com/little1bold/LBA-MCNet)
-28 | **IEEE TGRS** | Lightweight Progressive Multi-level Feature Collaborative Network for Remote Sensing Image Salient Object Detection | [Paper](https://ieeexplore.ieee.org/document/10737096)/Code
-29 | **IEEE TGRS** | Bi-Branch Multiscale Feature Joint Network for ORSI Salient Object Detection in Adverse Weather Conditions | [Paper](https://ieeexplore.ieee.org/document/10731909)/Code
-30 | **IEEE GRSL** | Dynamic Context Coordination for Salient Object Detection in Optical Remote Sensing Images | [Paper](https://ieeexplore.ieee.org/document/10738846)/Code
-31 | **IEEE TGRS** | United Domain Cognition Network for Salient Object Detection in Optical Remote Sensing Images | [Paper](https://ieeexplore.ieee.org/document/10752644)/[Code](https://github.com/CSYSI/UDCNet)
-32 | **The Visual Computer** | Enhanced Salient Object Detection in Remote Sensing Images via Dual-stream Semantic Interactive Network | [Paper](https://link.springer.com/article/10.1007/s00371-024-03713-8)/[Code](https://github.com/dqxfj99/DSINet)
-33 | **IEEE TGRS** | Learning to Adapt Using Test-Time Images for Salient Object Detection in Optical Remote Sensing Images | [Paper](https://ieeexplore.ieee.org/abstract/document/10764741)/Code
-34 | **IEEE TGRS** | Speed-oriented Lightweight Salient Object Detection in Optical Remote Sensing Images | [Paper](https://ieeexplore.ieee.org/abstract/document/10772137)/[Code](https://github.com/SpiritAshes/SOLNet)
-35 | **Electronics** | Lightweight Multi-Scale Feature Fusion Network for Salient Object Detection in Optical Remote Sensing Images | [Paper](https://www.mdpi.com/2079-9292/14/1/8)/Code
-36 | **IEEE TGRS** | LSHNet: Leveraging Structure-Prior With Hierarchical Features Updates for Salient Object Detection in Optical Remote Sensing Images | [Paper](https://ieeexplore.ieee.org/abstract/document/10699430)/Code
-37 | **ISAPE** | B2Net: Body and Boundary Learning for Salient Object Detection in Remote Sensing Images | [Paper](https://ieeexplore.ieee.org/document/10840418)/Code
-38 | **IEEE ROBIO** | Enhanced Salient Object Detection in Remote Sensing Images Using Intra-Class and Inter-Class Attention with Pyramid Vision Transformers | [Paper](https://ieeexplore.ieee.org/document/10907700)/Code
-39 | **IEEE WACV** | Defense against Adversarial Cloud Attack on Remote Sensing Salient Object Detection | [Paper](https://ieeexplore.ieee.org/document/10483622)/Code
+26 | **IEEE TGRS** | Localization, Balance and Affinity: A Stronger Multifaceted Collaborative Salient Object Detector in Remote Sensing Images | [Paper](https://ieeexplore.ieee.org/document/10770163)/[Code](https://github.com/little1bold/LBA-MCNet)
+27 | **IEEE TGRS** | Lightweight Progressive Multi-level Feature Collaborative Network for Remote Sensing Image Salient Object Detection | [Paper](https://ieeexplore.ieee.org/document/10737096)/Code
+28 | **IEEE TGRS** | Bi-Branch Multiscale Feature Joint Network for ORSI Salient Object Detection in Adverse Weather Conditions | [Paper](https://ieeexplore.ieee.org/document/10731909)/Code
+29 | **IEEE GRSL** | Dynamic Context Coordination for Salient Object Detection in Optical Remote Sensing Images | [Paper](https://ieeexplore.ieee.org/document/10738846)/Code
+30 | **IEEE TGRS** | United Domain Cognition Network for Salient Object Detection in Optical Remote Sensing Images | [Paper](https://ieeexplore.ieee.org/document/10752644)/[Code](https://github.com/CSYSI/UDCNet)
+31 | **The Visual Computer** | Enhanced Salient Object Detection in Remote Sensing Images via Dual-stream Semantic Interactive Network | [Paper](https://link.springer.com/article/10.1007/s00371-024-03713-8)/[Code](https://github.com/dqxfj99/DSINet)
+32 | **IEEE TGRS** | Learning to Adapt Using Test-Time Images for Salient Object Detection in Optical Remote Sensing Images | [Paper](https://ieeexplore.ieee.org/abstract/document/10764741)/Code
+33 | **IEEE TGRS** | Speed-oriented Lightweight Salient Object Detection in Optical Remote Sensing Images | [Paper](https://ieeexplore.ieee.org/abstract/document/10772137)/[Code](https://github.com/SpiritAshes/SOLNet)
+34 | **Electronics** | Lightweight Multi-Scale Feature Fusion Network for Salient Object Detection in Optical Remote Sensing Images | [Paper](https://www.mdpi.com/2079-9292/14/1/8)/Code
+35 | **IEEE TGRS** | LSHNet: Leveraging Structure-Prior With Hierarchical Features Updates for Salient Object Detection in Optical Remote Sensing Images | [Paper](https://ieeexplore.ieee.org/abstract/document/10699430)/Code
+36 | **ISAPE** | B2Net: Body and Boundary Learning for Salient Object Detection in Remote Sensing Images | [Paper](https://ieeexplore.ieee.org/document/10840418)/Code
+37 | **IEEE ROBIO** | Enhanced Salient Object Detection in Remote Sensing Images Using Intra-Class and Inter-Class Attention with Pyramid Vision Transformers | [Paper](https://ieeexplore.ieee.org/document/10907700)/Code
+38 | **IEEE WACV** | Defense against Adversarial Cloud Attack on Remote Sensing Salient Object Detection | [Paper](https://ieeexplore.ieee.org/document/10483622)/Code
 
 
 
