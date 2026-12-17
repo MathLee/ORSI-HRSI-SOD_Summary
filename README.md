@@ -76,7 +76,7 @@
 :triangular_flag_on_post:47 | **IEEE TGRS** | SDENet: Synergizing Domain-Adaptive Structural Priors with Edge-Constrained Progressive Decoding for ORSI Salient Object Detection | [Paper](https://xplorestaging.ieee.org/document/11797642)/[Code](https://github.com/zouduo/SDENet)
 :triangular_flag_on_post:48 | **Optics & Laser Technology** | SDSCNet: Structure-aware Detail-semantic Collaboration Network for Salient Object Detection in Optical Remote Sensing Images | [Paper](https://www.sciencedirect.com/science/article/abs/pii/S0030399226017469)/[Code](https://github.com/Daylight-tyf/SDSCNet)
 :triangular_flag_on_post:49 | **Neurocomputing** | GeoDiff-Mamba: Saliency-Aware Geometric Selective Scanning and High-Order Differential Attention Network for Salient Object Detection in Optical Remote Sensing Images | [Paper](https://www.sciencedirect.com/science/article/abs/pii/S0925231226033758)/Code
-:triangular_flag_on_post:50 | **IEEE TGRS** | Plug-and-Play Mutual Transfer for Joint Remote Sensing Salient Object Detection and Super-Resolution | Paper/Code
+:triangular_flag_on_post:50 | **IEEE TGRS** | Plug-and-Play Mutual Transfer for Joint Remote Sensing Salient Object Detection and Super-Resolution | [Paper](https://ieeexplore.ieee.org/document/11845956)/Code
 :triangular_flag_on_post:51 | **IEEE TGRS** | Harnessing the Power of SAM2 for Weakly Supervised Salient Object Detection in Optical Remote Sensing Images | Paper/Code
 
 
