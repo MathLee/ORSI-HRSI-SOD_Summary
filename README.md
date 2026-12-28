@@ -24,6 +24,13 @@
   
 # ORSI Salient Object Detection <a id="ORSI Salient Object Detection" class="anchor" href="ORSI Salient Object Detection" aria-hidden="true"><span class="octicon octicon-link"></span></a>    
 
+## 2027    
+**No.** | **Pub.** | **Title** | **Links** 
+:-: | :-: | :-  | :-: 
+:triangular_flag_on_post:1 | **Optics & Laser Technology** | Idea-Net: Index-driven Enhanced Association Network for Salient Object Detection in Optical Remote Sensing Images | [Paper](https://www.sciencedirect.com/science/article/pii/S003039922602829X)/Code
+
+
+
 ## 2026    
 **No.** | **Pub.** | **Title** | **Links** 
 :-: | :-: | :-  | :-: 
